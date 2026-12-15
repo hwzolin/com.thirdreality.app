@@ -1,6 +1,6 @@
 {
   "name": {
-    "en": "Smart Wall Outlet ZW1"
+    "en": "Smart Wall Outlet"
   },
   "class": "socket",
   "capabilities": [
@@ -66,7 +66,8 @@
       "Third Reality, Inc"
     ],
     "productId": [
-      "3RWP01073Z"
+      "3RWP01073Z",
+      "3RWP2073Z"
     ],
     "endpoints": {
       "1": {
