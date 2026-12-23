@@ -1494,6 +1494,54 @@
                 "integrity": "sha256:9893bdba95b9b11559ac08411262e754f9f280925a754d9127e57dc13cbbc3ba"
               }
             ]
+          },
+          {
+            "changelog": {
+              "en": "Added private attribute: metering only mode; added current overload alarm: if the combined current of both channels exceeds 16A for 2 minutes, the channel with the higher current is forcibly turned off; if the combined current exceeds 20A for 10 seconds, the channel with the higher current is forcibly turned off."
+            },
+            "device": {
+              "manufacturerName": [
+                "Thirdreality",
+                "Third Reality, Inc"
+              ],
+              "productId": "3RDP01072Z"
+            },
+            "files": [
+              {
+                "fileVersion": 60,
+                "imageType": 54197,
+                "manufacturerCode": 5127,
+                "maxHardwareVersion": 65520,
+                "minHardwareVersion": 0,
+                "size": 290458,
+                "name": "3RDP01072Z_ZHA_060_20261217_061327.ota",
+                "integrity": "sha256:15e7247dc3cd83da9438a7cc7cd146a5d74d70d1bfeb9e6028291ce4545d55c7"
+              }
+            ]
+          },
+          {
+            "changelog": {
+              "en": "Use a separate suspended task for the overload light effect instead of a timer."
+            },
+            "device": {
+              "manufacturerName": [
+                "Thirdreality",
+                "Third Reality, Inc"
+              ],
+              "productId": "3RDP01072Z"
+            },
+            "files": [
+              {
+                "fileVersion": 62,
+                "imageType": 54197,
+                "manufacturerCode": 5127,
+                "maxHardwareVersion": 65520,
+                "minHardwareVersion": 0,
+                "size": 291142,
+                "name": "3RDP01072Z_ZHA_062_20261223_072954.ota",
+                "integrity": "sha256:a399fc34e83b73f4e846be425fe7963027701c1ff710297b9bea44fdf9cc1aff"
+              }
+            ]
           }
         ],
         "wakeInstruction": {
@@ -3252,6 +3300,13 @@
         "measure_temperature",
         "alarm_motion"
       ],
+      "capabilitiesOptions": {
+        "alarm_motion": {
+          "title": {
+            "en": "NoMotion Alarm"
+          }
+        }
+      },
       "platforms": [
         "local",
         "cloud"
@@ -3597,7 +3652,38 @@
             }
           ]
         }
-      ]
+      ],
+      "firmwareUpdates": {
+        "updates": [
+          {
+            "changelog": {
+              "en": "Add an Install Code mode, improve the sudden change feature, and fix the battery-level non-reporting bug."
+            },
+            "device": {
+              "manufacturerName": [
+                "Third Reality",
+                "Third Reality, Inc"
+              ],
+              "productId": "3RTHS0324Z"
+            },
+            "files": [
+              {
+                "fileVersion": 17,
+                "imageType": 54209,
+                "manufacturerCode": 5127,
+                "maxHardwareVersion": 65520,
+                "minHardwareVersion": 0,
+                "size": 276070,
+                "name": "3RTHS0324Z_ZHA_017_20261221_010316.ota",
+                "integrity": "sha256:3fe78f97a7a66f5b0fc246d04690c423ed6759b955b92e739deafaf7dbe02cd0"
+              }
+            ]
+          }
+        ],
+        "wakeInstruction": {
+          "en": "Manual triggering devices. Once the status is synchronized on the Homey App, it indicates that the sleep mode has been exited."
+        }
+      }
     },
     {
       "name": {
@@ -3894,7 +3980,59 @@
             }
           ]
         }
-      ]
+      ],
+      "firmwareUpdates": {
+        "updates": [
+          {
+            "changelog": {
+              "en": "Added private attribute: metering only mode; added current overload alarm: if the combined current of both channels exceeds 16A for 2 minutes, the channel with the higher current is forcibly turned off; if the combined current exceeds 20A for 10 seconds, the channel with the higher current is forcibly turned off."
+            },
+            "device": {
+              "manufacturerName": [
+                "Thirdreality",
+                "Third Reality, Inc"
+              ],
+              "productId": "3RWP01073Z"
+            },
+            "files": [
+              {
+                "fileVersion": 60,
+                "imageType": 54198,
+                "manufacturerCode": 5127,
+                "maxHardwareVersion": 65520,
+                "minHardwareVersion": 0,
+                "size": 290382,
+                "name": "3RWP01073Z_ZHA_060_20261217_062136.ota",
+                "integrity": "sha256:a248428eaf6f5e7ca3fed7727aa6db331f14cfb3c96337b8261d272ff14681cf"
+              }
+            ]
+          },
+          {
+            "changelog": {
+              "en": "Use a separate suspended task for the overload light effect instead of a timer."
+            },
+            "device": {
+              "manufacturerName": [
+                "Thirdreality",
+                "Third Reality, Inc"
+              ],
+              "productId": "3RWP01073Z"
+            },
+            "files": [
+              {
+                "fileVersion": 62,
+                "imageType": 54198,
+                "manufacturerCode": 5127,
+                "maxHardwareVersion": 65520,
+                "minHardwareVersion": 0,
+                "size": 291174,
+                "name": "3RWP01073Z_ZHA_062_20261223_072856.ota",
+                "integrity": "sha256:36468904383d67e2c64238a657cc211790b2135ae06b78eb40f97181aea17d68"
+              }
+            ]
+          }
+        ]
+      }
     },
     {
       "name": {
