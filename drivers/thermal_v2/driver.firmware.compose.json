@@ -1,0 +1,31 @@
+{
+  "updates": [
+    {
+      "changelog": {
+        "en": "Add an Install Code mode, improve the sudden change feature, and fix the battery-level non-reporting bug."
+      },
+      "device": {
+        "manufacturerName": [
+          "Third Reality",
+          "Third Reality, Inc"
+        ],
+        "productId": "3RTHS0324Z"
+      },
+      "files": [
+        {
+          "fileVersion": 17,
+          "imageType": 54209,
+          "manufacturerCode": 5127,
+          "maxHardwareVersion": 65520,
+          "minHardwareVersion": 0,
+          "size": 276070,
+          "name": "3RTHS0324Z_ZHA_017_20261221_010316.ota",
+          "integrity": "sha256:3fe78f97a7a66f5b0fc246d04690c423ed6759b955b92e739deafaf7dbe02cd0"
+        }
+      ]
+    }
+  ],
+  "wakeInstruction": {
+    "en": "Manual triggering devices. Once the status is synchronized on the Homey App, it indicates that the sleep mode has been exited."
+  }
+}
