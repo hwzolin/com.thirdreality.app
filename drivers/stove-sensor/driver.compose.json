@@ -8,6 +8,13 @@
     "measure_temperature",
     "alarm_motion"
   ],
+  "capabilitiesOptions": {
+    "alarm_motion": {
+      "title": {
+        "en": "NoMotion Alarm"
+      }
+    }
+  },
   "platforms": [
     "local",
     "cloud"
