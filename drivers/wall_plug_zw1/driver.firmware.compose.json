@@ -47,6 +47,30 @@
           "integrity": "sha256:36468904383d67e2c64238a657cc211790b2135ae06b78eb40f97181aea17d68"
         }
       ]
+    },
+    {
+      "changelog": {
+        "en": "The overload light effect should be suspended in a separate task instead of using a timer."
+      },
+      "device": {
+        "manufacturerName": [
+          "Thirdreality",
+          "Third Reality, Inc"
+        ],
+        "productId": "3RWP2073Z"
+      },
+      "files": [
+        {
+          "fileVersion": 62,
+          "imageType": 54288,
+          "manufacturerCode": 5127,
+          "maxHardwareVersion": 65520,
+          "minHardwareVersion": 0,
+          "size": 291126,
+          "name": "3RWP2073Z_ZHA_062_20261225_005233.ota",
+          "integrity": "sha256:fb81d98b43c063532c548ac6ffc545866e8474e089f29dcb0caa6394ec9329cd"
+        }
+      ]
     }
   ]
 }
