@@ -3,7 +3,12 @@ ThirdReality Devices support without Bridge for Homey
 
 ## Release notes:
 
+### v1.0.34
+
+- OTA support: Smart Button ZB2 v1.00.16
+
 ### v1.0.33
+
 - Add support for Smart Stove Sensor SZ20
 - Add support for Gen 2 Wall Outlet 3RWP2073Z
 - Add support for Color Bulb LZ10

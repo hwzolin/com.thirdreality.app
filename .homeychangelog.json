@@ -94,5 +94,11 @@
   },
   "1.0.32": {
     "en": "1. Support Smart Color Bulb LZ12\\n2. Support Smart Outdoor Range Extender HZ20\\n3. Button ZB2: fix the issue where exceptions cannot be captured due to timing problems\\n4. OTA support: Water Leak Sensor v1.00.80\\n"
+  },
+  "1.0.33": {
+    "en": "Add support for Smart Stove Sensor SZ20, add support for Gen 2 Wall Outlet 3RWP2073Z, add support for Color Bulb LZ10, OTA support: Wall Outlet v1.00.62, OTA support: Dual Channel v1.00.62, OTA support: Wall Outlet Gen2 v1.00.62"
+  },
+  "1.0.34": {
+    "en": "OTA support: Smart Button ZB2 v1.00.16"
   }
 }
